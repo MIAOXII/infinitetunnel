@@ -28,4 +28,4 @@ ES modules need a server (not file://):
 `npx serve .`  or  `python3 -m http.server`
 
 ## Before deploy
-Replace `YOUR-DOMAIN.vercel.app` in index.html, robots.txt, sitemap.xml.
+Replace `infinitetunnel.vercel.app` in index.html, robots.txt, sitemap.xml.
