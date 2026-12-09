@@ -37,7 +37,7 @@ export function setSpd(v) {
 
 function renderModeButton() {
   const b = $('#mode');
-  b.title = 'Sound style: ' + SOUND_MODES[state.soundMode] + ' (click to switch)';
+  b.textContent = 'Sound style: ' + SOUND_MODES[state.soundMode];
   b.setAttribute('aria-pressed', state.soundMode === 'glass');
 }
 
