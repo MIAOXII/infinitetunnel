@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Infinite Tunnel | Interactive Six-Dimension Web Experience by Miaoxii</title>
+<meta name="description" content="Infinite Tunnel is a free interactive web experience by Miaoxii. Scroll or swipe through endless gothic arches and fall through six atmospheric dimensions with ambient sound.">
+<meta name="keywords" content="infinite tunnel, interactive web experience, creative coding, canvas animation, immersive website, generative art, Miaoxii, portfolio">
+<meta name="author" content="Miaoxii">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#000000">
+<meta name="application-name" content="Infinite Tunnel">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://YOUR-DOMAIN.vercel.app/">
+<link rel="author" href="https://miaoxii.vercel.app">
+<link rel="me" href="https://miaoxii.vercel.app">
+<link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Miaoxii">
+<meta property="og:title" content="Infinite Tunnel | Interactive Six-Dimension Web Experience">
+<meta property="og:description" content="Scroll, swipe or use the arrow keys to fall through six dimensions of endless gothic arches.">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://YOUR-DOMAIN.vercel.app/">
+<meta property="og:image" content="https://YOUR-DOMAIN.vercel.app/assets/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Infinite Tunnel: glowing purple gothic arches receding into the distance">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://YOUR-DOMAIN.vercel.app/assets/images/og-image.png">
+<meta name="twitter:title" content="Infinite Tunnel | Interactive Six-Dimension Web Experience">
+<meta name="twitter:description" content="Scroll, swipe or use the arrow keys to fall through six dimensions of endless gothic arches.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Infinite Tunnel","description":"An interactive web experience where you fall through six atmospheric dimensions of endless gothic arches, with an optional auto-drift mode.","applicationCategory":"EntertainmentApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript and HTML5 canvas","url":"https://YOUR-DOMAIN.vercel.app/","image":"https://YOUR-DOMAIN.vercel.app/assets/images/og-image.png","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Miaoxii","url":"https://miaoxii.vercel.app","sameAs":["https://miaoxii.vercel.app"]}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<main>
+<canvas id="c" role="img" aria-label="An endless tunnel of gothic arches that changes dimension as you scroll"></canvas>
+<div id="vg"></div>
+<div id="hud"><span id="dn">Infinite Tunnel</span></div>
+<div id="tools">
+  <div class="row">
+    <button class="pill" id="snd" aria-pressed="true">Sound on</button>
+    <button class="pill" id="mode" aria-pressed="false" title="Switch between ambient whoosh and glass chimes">Sound style</button>
+    <button class="pill" id="drift" aria-pressed="false">Drift off</button>
+  </div>
+  <label class="pill" id="spdw" hidden><span>Slow</span><input type="range" id="spd" min="0.3" max="3" step="0.1" value="1" aria-label="Drift speed, slow to fast"><span>Fast</span></label>
+</div>
+<div id="title" aria-live="polite"><h2 id="th"></h2><p id="tp"></p></div>
+<div id="dots" role="group" aria-label="Dimensions"></div>
+<div id="intro">
+  <h1>Infinite<br>Tunnel</h1>
+  <p>Scroll, swipe or use the arrow keys to fall through six dimensions.</p>
+  <button id="go">Enter the portal</button>
+</div>
+<section class="sr" aria-label="About Infinite Tunnel">
+  <h2>About this experience</h2>
+  <p>Infinite Tunnel is an interactive web experience by <a href="https://miaoxii.vercel.app" rel="author">Miaoxii</a>. Scroll, swipe or use the arrow keys to move forward through an endless tunnel of gothic arches. Every few arches the tunnel changes into a new dimension with its own colors and particles. Turn on drift to travel automatically and choose a slow or fast pace.</p>
+  <h2>The six dimensions</h2>
+  <ol>
+    <li><h3>Midnight Garden</h3><p>Something is blooming after dark.</p></li>
+    <li><h3>Crimson Theatre</h3><p>The curtain was never really closed.</p></li>
+    <li><h3>Cloud Realm</h3><p>Soft, slow and a little bit pink.</p></li>
+    <li><h3>Starry Ocean</h3><p>Every light down here is alive.</p></li>
+    <li><h3>Mirror Maze</h3><p>Which way did you come in?</p></li>
+    <li><h3>The Void</h3><p>Almost nothing. Keep going.</p></li>
+  </ol>
+  <h2>Controls</h2>
+  <p>Mouse wheel, click and drag, press and hold, touch swipe, arrow keys, Page Up, Page Down and Space move you through the tunnel. Click or tap for a chime. Press the bracket keys to change drift speed. Use the sound style button to switch between ambient whoosh and glass chimes.</p>
+</section>
+<noscript><p style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;background:#000;color:#efe6d8;font-size:1.3rem">Infinite Tunnel needs JavaScript to run. Visit Miaoxii's portfolio at miaoxii.vercel.app.</p></noscript>
+</main>
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>
